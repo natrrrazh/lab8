@@ -1,0 +1,18 @@
+{
+  "users": {
+    "tk_admin": {
+      "Username": "admin",
+      "id": "tk_admin",
+      "imageUrl": "",
+      "password": "admin",
+      "role": "admin"
+    },
+    "tk_khach": {
+      "Username": "khach",
+      "id": "tk_khach",
+      "imageUrl": "",
+      "password": "123",
+      "role": "user"
+    }
+  }
+}
